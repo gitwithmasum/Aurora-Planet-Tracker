@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T08:06:25.046409+00:00",
+  "fetchedAt": "2026-11-30T22:27:33.911162+00:00",
   "weatherSource": "Open-Meteo Forecast API (model-based point samples)",
   "weatherUrl": "https://open-meteo.com/en/docs",
   "eventSource": "NASA EONET v3",
@@ -9,26 +9,26 @@
       "name": "North America",
       "lat": 40,
       "lon": -100,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": -0.9,
-      "cloudPercent": 0,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 9.1,
+      "cloudPercent": 2,
       "precipitationMm": 0.0
     },
     {
       "name": "South America",
       "lat": -15,
       "lon": -60,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 24.9,
-      "cloudPercent": 89,
-      "precipitationMm": 0.0
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 29.0,
+      "cloudPercent": 82,
+      "precipitationMm": 0.03
     },
     {
       "name": "Europe",
       "lat": 50,
       "lon": 12,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": -3.4,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": -2.3,
       "cloudPercent": 100,
       "precipitationMm": 0.0
     },
@@ -36,17 +36,17 @@
       "name": "West Africa",
       "lat": 8,
       "lon": -3,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 24.5,
-      "cloudPercent": 85,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 25.4,
+      "cloudPercent": 2,
       "precipitationMm": 0.0
     },
     {
       "name": "East Africa",
       "lat": -5,
       "lon": 36,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 27.9,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 21.9,
       "cloudPercent": 100,
       "precipitationMm": 0.0
     },
@@ -54,8 +54,8 @@
       "name": "South Asia",
       "lat": 23,
       "lon": 80,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 24.0,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 13.9,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -63,26 +63,26 @@
       "name": "East Asia",
       "lat": 35,
       "lon": 120,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 15.9,
-      "cloudPercent": 0,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 13.6,
+      "cloudPercent": 21,
       "precipitationMm": 0.0
     },
     {
       "name": "Southeast Asia",
       "lat": 2,
       "lon": 114,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 29.4,
-      "cloudPercent": 42,
-      "precipitationMm": 0.0
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 20.9,
+      "cloudPercent": 100,
+      "precipitationMm": 0.35
     },
     {
       "name": "Australia",
       "lat": -25,
       "lon": 135,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 29.9,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 22.9,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -90,8 +90,8 @@
       "name": "Arctic",
       "lat": 75,
       "lon": 0,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 3.6,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 3.7,
       "cloudPercent": 100,
       "precipitationMm": 0.0
     },
@@ -99,8 +99,8 @@
       "name": "Antarctic",
       "lat": -72,
       "lon": 35,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": -18.1,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": -20.8,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -108,17 +108,17 @@
       "name": "North Pacific",
       "lat": 25,
       "lon": -155,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 22.5,
-      "cloudPercent": 59,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 22.4,
+      "cloudPercent": 100,
       "precipitationMm": 0.0
     },
     {
       "name": "South Pacific",
       "lat": -25,
       "lon": -135,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 19.6,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 20.7,
       "cloudPercent": 22,
       "precipitationMm": 0.0
     },
@@ -126,53 +126,53 @@
       "name": "Atlantic",
       "lat": 12,
       "lon": -35,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 26.3,
-      "cloudPercent": 70,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 26.9,
+      "cloudPercent": 93,
       "precipitationMm": 0.0
     },
     {
       "name": "Indian Ocean",
       "lat": -20,
       "lon": 80,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 24.3,
-      "cloudPercent": 22,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 23.5,
+      "cloudPercent": 89,
       "precipitationMm": 0.0
     },
     {
       "name": "North Asia",
       "lat": 60,
       "lon": 90,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": -16.0,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": -12.3,
       "cloudPercent": 100,
-      "precipitationMm": 0.0
+      "precipitationMm": 0.03
     },
     {
       "name": "Central America",
       "lat": 15,
       "lon": -90,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 17.1,
-      "cloudPercent": 76,
-      "precipitationMm": 0.0
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 21.1,
+      "cloudPercent": 85,
+      "precipitationMm": 0.08
     },
     {
       "name": "Middle East",
       "lat": 29,
       "lon": 48,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 23.5,
-      "cloudPercent": 100,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 21.1,
+      "cloudPercent": 60,
       "precipitationMm": 0.0
     },
     {
       "name": "Southern Africa",
       "lat": -27,
       "lon": 25,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 28.3,
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 22.2,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -180,13 +180,40 @@
       "name": "North Atlantic",
       "lat": 55,
       "lon": -36,
-      "observedAt": "2026-11-30T08:00Z",
-      "temperatureC": 3.2,
-      "cloudPercent": 17,
-      "precipitationMm": 0.1
+      "observedAt": "2026-11-30T22:15Z",
+      "temperatureC": 4.9,
+      "cloudPercent": 82,
+      "precipitationMm": 0.03
     }
   ],
   "events": [
+    {
+      "id": "EONET_26791",
+      "title": "Wildfire Dugger, Cleburne, Alabama",
+      "category": "Wildfires",
+      "lat": 33.877067,
+      "lon": -85.567703,
+      "date": "2026-11-25T10:43:00Z",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791"
+    },
+    {
+      "id": "EONET_26792",
+      "title": "Wildfire Bagley, Lafayette, Mississippi",
+      "category": "Wildfires",
+      "lat": 34.478889,
+      "lon": -89.405333,
+      "date": "2026-11-24T10:44:00Z",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792"
+    },
+    {
+      "id": "EONET_26793",
+      "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+      "category": "Wildfires",
+      "lat": 42.8927838,
+      "lon": -88.5082286,
+      "date": "2026-11-24T08:15:00Z",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793"
+    },
     {
       "id": "EONET_26661",
       "title": "Wildfire Little Ridge, Highland, Virginia",
@@ -375,33 +402,6 @@
       "lon": -89.5974,
       "date": "2026-11-11T09:57:00Z",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26332"
-    },
-    {
-      "id": "EONET_26576",
-      "title": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
-      "category": "Wildfires",
-      "lat": 32.446972,
-      "lon": -85.653222,
-      "date": "2026-11-11T08:18:00Z",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26576"
-    },
-    {
-      "id": "EONET_26577",
-      "title": "Prescribed Fire Strawberry RX, Wasatch, Utah",
-      "category": "Wildfires",
-      "lat": 40.31,
-      "lon": -111.2668,
-      "date": "2026-11-10T17:06:00Z",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26577"
-    },
-    {
-      "id": "EONET_26333",
-      "title": "Prescribed Fire Compartment 170 RX, Greene, Georgia",
-      "category": "Wildfires",
-      "lat": 33.747313,
-      "lon": -83.259363,
-      "date": "2026-11-09T16:30:00Z",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26333"
     }
   ],
   "errors": []
