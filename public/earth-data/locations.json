@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo Forecast API",
-  "fetchedAt": "2026-12-06T22:50:14.277393+00:00",
+  "fetchedAt": "2026-12-07T08:40:14.921219+00:00",
   "sourceUrl": "https://open-meteo.com/en/docs",
   "historyNote": "Past days from Open-Meteo weather-model/analysis products, not station-confirmed historical observations",
   "locations": [
@@ -9,19 +9,13 @@
       "country": "Bangladesh",
       "lat": 23.81,
       "lon": 90.41,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 17.4,
-      "cloudPercent": 0,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 26.2,
+      "cloudPercent": 4,
       "precipitationMm": 0.0,
-      "humidityPercent": 88,
-      "windKmh": 3.3,
+      "humidityPercent": 46,
+      "windKmh": 6.1,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 28.9,
-          "minC": 18.3,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 29.2,
@@ -63,6 +57,12 @@
           "maxC": 25.9,
           "minC": 16.9,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 26.3,
+          "minC": 17.1,
+          "rainMm": 0.0
         }
       ]
     },
@@ -71,19 +71,13 @@
       "country": "Bangladesh",
       "lat": 22.36,
       "lon": 91.78,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 17.4,
-      "cloudPercent": 49,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 25.8,
+      "cloudPercent": 0,
       "precipitationMm": 0.0,
-      "humidityPercent": 85,
-      "windKmh": 5.0,
+      "humidityPercent": 51,
+      "windKmh": 7.4,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 30.1,
-          "minC": 21.4,
-          "rainMm": 0.1
-        },
         {
           "date": "2026-11-30",
           "maxC": 29.9,
@@ -125,6 +119,12 @@
           "maxC": 25.5,
           "minC": 17.1,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 25.9,
+          "minC": 16.9,
+          "rainMm": 0.0
         }
       ]
     },
@@ -133,19 +133,13 @@
       "country": "India",
       "lat": 28.61,
       "lon": 77.21,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 14.4,
-      "cloudPercent": 14,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 21.1,
+      "cloudPercent": 30,
       "precipitationMm": 0.0,
-      "humidityPercent": 80,
-      "windKmh": 8.1,
+      "humidityPercent": 49,
+      "windKmh": 11.8,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 23.2,
-          "minC": 12.6,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 23.4,
@@ -185,7 +179,13 @@
         {
           "date": "2026-12-06",
           "maxC": 23.9,
-          "minC": 13.9,
+          "minC": 13.7,
+          "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 21.2,
+          "minC": 12.5,
           "rainMm": 0.0
         }
       ]
@@ -195,19 +195,13 @@
       "country": "India",
       "lat": 19.08,
       "lon": 72.88,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 24.8,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 32.6,
       "cloudPercent": 0,
       "precipitationMm": 0.0,
-      "humidityPercent": 54,
-      "windKmh": 3.1,
+      "humidityPercent": 41,
+      "windKmh": 10.5,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 32.8,
-          "minC": 23.2,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 33.5,
@@ -249,6 +243,12 @@
           "maxC": 33.2,
           "minC": 23.1,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 32.9,
+          "minC": 23.5,
+          "rainMm": 0.0
         }
       ]
     },
@@ -257,19 +257,13 @@
       "country": "Japan",
       "lat": 35.68,
       "lon": 139.69,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 11.3,
-      "cloudPercent": 80,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 11.7,
+      "cloudPercent": 86,
       "precipitationMm": 0.0,
-      "humidityPercent": 97,
-      "windKmh": 5.2,
+      "humidityPercent": 91,
+      "windKmh": 4.3,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 13.3,
-          "minC": 4.0,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 13.4,
@@ -310,7 +304,13 @@
           "date": "2026-12-06",
           "maxC": 19.3,
           "minC": 8.7,
-          "rainMm": 4.3
+          "rainMm": 6.8
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 12.0,
+          "minC": 10.6,
+          "rainMm": 12.8
         }
       ]
     },
@@ -319,19 +319,13 @@
       "country": "South Korea",
       "lat": 37.57,
       "lon": 126.98,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 9.7,
-      "cloudPercent": 93,
-      "precipitationMm": 0.03,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 8.7,
+      "cloudPercent": 100,
+      "precipitationMm": 0.55,
       "humidityPercent": 90,
-      "windKmh": 10.4,
+      "windKmh": 13.4,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 5.6,
-          "minC": -1.5,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 14.1,
@@ -372,7 +366,13 @@
           "date": "2026-12-06",
           "maxC": 11.2,
           "minC": 8.9,
-          "rainMm": 4.2
+          "rainMm": 3.2
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 12.1,
+          "minC": 6.5,
+          "rainMm": 26.8
         }
       ]
     },
@@ -381,19 +381,13 @@
       "country": "Singapore",
       "lat": 1.29,
       "lon": 103.85,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 25.5,
-      "cloudPercent": 64,
-      "precipitationMm": 0.0,
-      "humidityPercent": 93,
-      "windKmh": 7.2,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 31.2,
+      "cloudPercent": 54,
+      "precipitationMm": 0.03,
+      "humidityPercent": 67,
+      "windKmh": 10.6,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 28.8,
-          "minC": 25.2,
-          "rainMm": 15.1
-        },
         {
           "date": "2026-11-30",
           "maxC": 29.7,
@@ -435,6 +429,12 @@
           "maxC": 31.1,
           "minC": 25.6,
           "rainMm": 2.2
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 32.3,
+          "minC": 25.5,
+          "rainMm": 0.3
         }
       ]
     },
@@ -443,19 +443,13 @@
       "country": "United Arab Emirates",
       "lat": 25.2,
       "lon": 55.27,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 22.6,
-      "cloudPercent": 77,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 27.1,
+      "cloudPercent": 97,
       "precipitationMm": 0.0,
-      "humidityPercent": 86,
-      "windKmh": 4.9,
+      "humidityPercent": 52,
+      "windKmh": 8.1,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 29.3,
-          "minC": 22.8,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 29.9,
@@ -497,6 +491,12 @@
           "maxC": 27.1,
           "minC": 20.9,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 27.4,
+          "minC": 22.1,
+          "rainMm": 0.0
         }
       ]
     },
@@ -505,19 +505,13 @@
       "country": "Saudi Arabia",
       "lat": 21.49,
       "lon": 39.19,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 25.3,
-      "cloudPercent": 61,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 28.2,
+      "cloudPercent": 1,
       "precipitationMm": 0.0,
-      "humidityPercent": 64,
-      "windKmh": 14.2,
+      "humidityPercent": 46,
+      "windKmh": 15.6,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 33.6,
-          "minC": 25.8,
-          "rainMm": 0.2
-        },
         {
           "date": "2026-11-30",
           "maxC": 33.9,
@@ -557,7 +551,13 @@
         {
           "date": "2026-12-06",
           "maxC": 29.6,
-          "minC": 25.0,
+          "minC": 25.2,
+          "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 28.4,
+          "minC": 22.7,
           "rainMm": 0.0
         }
       ]
@@ -567,19 +567,13 @@
       "country": "United Kingdom",
       "lat": 51.51,
       "lon": -0.13,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 9.2,
-      "cloudPercent": 100,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 7.8,
+      "cloudPercent": 72,
       "precipitationMm": 0.0,
-      "humidityPercent": 77,
-      "windKmh": 3.6,
+      "humidityPercent": 78,
+      "windKmh": 7.6,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 11.5,
-          "minC": 8.3,
-          "rainMm": 1.3
-        },
         {
           "date": "2026-11-30",
           "maxC": 13.0,
@@ -619,7 +613,13 @@
         {
           "date": "2026-12-06",
           "maxC": 9.4,
-          "minC": 8.7,
+          "minC": 8.5,
+          "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 8.5,
+          "minC": 7.1,
           "rainMm": 0.0
         }
       ]
@@ -629,19 +629,13 @@
       "country": "France",
       "lat": 48.86,
       "lon": 2.35,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 1.7,
-      "cloudPercent": 79,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": -0.1,
+      "cloudPercent": 100,
       "precipitationMm": 0.0,
-      "humidityPercent": 83,
-      "windKmh": 4.3,
+      "humidityPercent": 94,
+      "windKmh": 3.6,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 9.0,
-          "minC": 3.5,
-          "rainMm": 6.4
-        },
         {
           "date": "2026-11-30",
           "maxC": 6.2,
@@ -681,7 +675,13 @@
         {
           "date": "2026-12-06",
           "maxC": 5.3,
-          "minC": 1.6,
+          "minC": 1.7,
+          "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 1.9,
+          "minC": -0.1,
           "rainMm": 0.0
         }
       ]
@@ -691,19 +691,13 @@
       "country": "United States",
       "lat": 40.71,
       "lon": -74.01,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 8.7,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 15.5,
       "cloudPercent": 100,
-      "precipitationMm": 0.0,
-      "humidityPercent": 77,
-      "windKmh": 17.4,
+      "precipitationMm": 6.9,
+      "humidityPercent": 93,
+      "windKmh": 24.4,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 13.0,
-          "minC": 4.3,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 14.3,
@@ -745,6 +739,12 @@
           "maxC": 16.9,
           "minC": 4.9,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 17.7,
+          "minC": 4.8,
+          "rainMm": 28.0
         }
       ]
     },
@@ -753,19 +753,13 @@
       "country": "United States",
       "lat": 34.05,
       "lon": -118.24,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 20.0,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 10.4,
       "cloudPercent": 0,
       "precipitationMm": 0.0,
-      "humidityPercent": 22,
-      "windKmh": 10.8,
+      "humidityPercent": 44,
+      "windKmh": 8.9,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 23.1,
-          "minC": 10.7,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 21.5,
@@ -804,8 +798,14 @@
         },
         {
           "date": "2026-12-06",
-          "maxC": 20.1,
+          "maxC": 20.5,
           "minC": 8.0,
+          "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 21.7,
+          "minC": 8.6,
           "rainMm": 0.0
         }
       ]
@@ -815,19 +815,13 @@
       "country": "Canada",
       "lat": 43.65,
       "lon": -79.38,
-      "observedAt": "2026-12-06T22:45Z",
+      "observedAt": "2026-12-07T08:30Z",
       "temperatureC": 8.9,
       "cloudPercent": 100,
-      "precipitationMm": 0.3,
-      "humidityPercent": 93,
-      "windKmh": 17.1,
+      "precipitationMm": 0.0,
+      "humidityPercent": 83,
+      "windKmh": 21.2,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 8.9,
-          "minC": 4.6,
-          "rainMm": 0.3
-        },
         {
           "date": "2026-11-30",
           "maxC": 7.8,
@@ -866,9 +860,15 @@
         },
         {
           "date": "2026-12-06",
-          "maxC": 9.0,
+          "maxC": 9.4,
           "minC": 3.6,
-          "rainMm": 4.8
+          "rainMm": 2.6
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 12.5,
+          "minC": 1.7,
+          "rainMm": 11.9
         }
       ]
     },
@@ -877,19 +877,13 @@
       "country": "Australia",
       "lat": -33.87,
       "lon": 151.21,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 25.4,
-      "cloudPercent": 44,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 18.6,
+      "cloudPercent": 100,
       "precipitationMm": 0.0,
-      "humidityPercent": 61,
-      "windKmh": 33.0,
+      "humidityPercent": 56,
+      "windKmh": 25.7,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 23.7,
-          "minC": 16.2,
-          "rainMm": 2.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 22.4,
@@ -928,9 +922,15 @@
         },
         {
           "date": "2026-12-06",
-          "maxC": 31.5,
-          "minC": 21.4,
+          "maxC": 29.4,
+          "minC": 22.4,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 22.6,
+          "minC": 16.2,
+          "rainMm": 1.2
         }
       ]
     },
@@ -939,19 +939,13 @@
       "country": "Brazil",
       "lat": -23.55,
       "lon": -46.63,
-      "observedAt": "2026-12-06T22:45Z",
+      "observedAt": "2026-12-07T08:30Z",
       "temperatureC": 19.3,
-      "cloudPercent": 99,
-      "precipitationMm": 0.33,
-      "humidityPercent": 95,
-      "windKmh": 8.4,
+      "cloudPercent": 100,
+      "precipitationMm": 0.03,
+      "humidityPercent": 93,
+      "windKmh": 21.1,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 25.2,
-          "minC": 18.1,
-          "rainMm": 3.7
-        },
         {
           "date": "2026-11-30",
           "maxC": 26.4,
@@ -990,9 +984,15 @@
         },
         {
           "date": "2026-12-06",
-          "maxC": 22.7,
+          "maxC": 23.1,
           "minC": 15.7,
-          "rainMm": 27.2
+          "rainMm": 21.3
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 25.8,
+          "minC": 19.0,
+          "rainMm": 21.2
         }
       ]
     },
@@ -1001,19 +1001,13 @@
       "country": "Egypt",
       "lat": 30.04,
       "lon": 31.24,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 12.9,
-      "cloudPercent": 19,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 14.1,
+      "cloudPercent": 98,
       "precipitationMm": 0.0,
-      "humidityPercent": 77,
-      "windKmh": 3.1,
+      "humidityPercent": 74,
+      "windKmh": 6.7,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 23.8,
-          "minC": 13.3,
-          "rainMm": 0.0
-        },
         {
           "date": "2026-11-30",
           "maxC": 22.4,
@@ -1055,6 +1049,12 @@
           "maxC": 19.4,
           "minC": 11.8,
           "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 16.8,
+          "minC": 11.0,
+          "rainMm": 0.8
         }
       ]
     },
@@ -1063,19 +1063,13 @@
       "country": "South Africa",
       "lat": -33.92,
       "lon": 18.42,
-      "observedAt": "2026-12-06T22:45Z",
-      "temperatureC": 18.0,
+      "observedAt": "2026-12-07T08:30Z",
+      "temperatureC": 29.1,
       "cloudPercent": 0,
       "precipitationMm": 0.0,
-      "humidityPercent": 72,
-      "windKmh": 19.7,
+      "humidityPercent": 33,
+      "windKmh": 9.8,
       "history": [
-        {
-          "date": "2026-11-29",
-          "maxC": 23.4,
-          "minC": 15.8,
-          "rainMm": 0.8
-        },
         {
           "date": "2026-11-30",
           "maxC": 25.5,
@@ -1116,6 +1110,12 @@
           "date": "2026-12-06",
           "maxC": 26.4,
           "minC": 16.0,
+          "rainMm": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "maxC": 32.3,
+          "minC": 16.6,
           "rainMm": 0.0
         }
       ]
