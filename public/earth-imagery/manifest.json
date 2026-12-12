@@ -2,7 +2,7 @@
   "source": "NASA Global Imagery Browse Services (GIBS)",
   "product": "MODIS_Terra_CorrectedReflectance_TrueColor",
   "provider": "MODIS Terra (corrected reflectance, true color)",
-  "fetchedAt": "2026-12-11T03:56:38.814866+00:00",
+  "fetchedAt": "2026-12-12T03:47:06.741462+00:00",
   "serviceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi",
   "projection": "EPSG:4326",
   "snapshots": [
