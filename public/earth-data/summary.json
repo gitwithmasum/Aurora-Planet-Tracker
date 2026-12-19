@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:57:43.816272+00:00",
+  "fetchedAt": "2026-12-19T21:12:24.297567+00:00",
   "weatherSource": "Open-Meteo Forecast API (model-based point samples)",
   "weatherUrl": "https://open-meteo.com/en/docs",
   "eventSource": "NASA EONET v3",
@@ -9,71 +9,71 @@
       "name": "North America",
       "lat": 40,
       "lon": -100,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 7.6,
-      "cloudPercent": 0,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 13.6,
+      "cloudPercent": 13,
       "precipitationMm": 0.0
     },
     {
       "name": "South America",
       "lat": -15,
       "lon": -60,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 32.4,
-      "cloudPercent": 11,
-      "precipitationMm": 0.0
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 31.4,
+      "cloudPercent": 5,
+      "precipitationMm": 0.03
     },
     {
       "name": "Europe",
       "lat": 50,
       "lon": 12,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 2.0,
-      "cloudPercent": 70,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 2.3,
+      "cloudPercent": 86,
       "precipitationMm": 0.0
     },
     {
       "name": "West Africa",
       "lat": 8,
       "lon": -3,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 35.0,
-      "cloudPercent": 22,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 28.0,
+      "cloudPercent": 0,
       "precipitationMm": 0.0
     },
     {
       "name": "East Africa",
       "lat": -5,
       "lon": 36,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 22.6,
-      "cloudPercent": 26,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 20.4,
+      "cloudPercent": 6,
       "precipitationMm": 0.0
     },
     {
       "name": "South Asia",
       "lat": 23,
       "lon": 80,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 14.5,
-      "cloudPercent": 97,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 12.6,
+      "cloudPercent": 57,
       "precipitationMm": 0.0
     },
     {
       "name": "East Asia",
       "lat": 35,
       "lon": 120,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 2.7,
-      "cloudPercent": 99,
-      "precipitationMm": 0.0
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 2.8,
+      "cloudPercent": 100,
+      "precipitationMm": 0.05
     },
     {
       "name": "Southeast Asia",
       "lat": 2,
       "lon": 114,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 20.6,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 20.8,
       "cloudPercent": 100,
       "precipitationMm": 0.0
     },
@@ -81,26 +81,26 @@
       "name": "Australia",
       "lat": -25,
       "lon": 135,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 28.4,
-      "cloudPercent": 97,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 25.2,
+      "cloudPercent": 77,
       "precipitationMm": 0.0
     },
     {
       "name": "Arctic",
       "lat": 75,
       "lon": 0,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 1.4,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 0.9,
       "cloudPercent": 100,
-      "precipitationMm": 0.0
+      "precipitationMm": 0.03
     },
     {
       "name": "Antarctic",
       "lat": -72,
       "lon": 35,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": -14.6,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": -17.3,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -108,62 +108,62 @@
       "name": "North Pacific",
       "lat": 25,
       "lon": -155,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 22.4,
-      "cloudPercent": 13,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 22.2,
+      "cloudPercent": 11,
       "precipitationMm": 0.0
     },
     {
       "name": "South Pacific",
       "lat": -25,
       "lon": -135,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 21.0,
-      "cloudPercent": 20,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 21.5,
+      "cloudPercent": 42,
       "precipitationMm": 0.0
     },
     {
       "name": "Atlantic",
       "lat": 12,
       "lon": -35,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 26.3,
-      "cloudPercent": 99,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 26.6,
+      "cloudPercent": 100,
       "precipitationMm": 0.0
     },
     {
       "name": "Indian Ocean",
       "lat": -20,
       "lon": 80,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 25.6,
-      "cloudPercent": 26,
-      "precipitationMm": 0.03
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 25.0,
+      "cloudPercent": 13,
+      "precipitationMm": 0.0
     },
     {
       "name": "North Asia",
       "lat": 60,
       "lon": 90,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": -11.5,
-      "cloudPercent": 100,
-      "precipitationMm": 0.05
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": -12.2,
+      "cloudPercent": 99,
+      "precipitationMm": 0.03
     },
     {
       "name": "Central America",
       "lat": 15,
       "lon": -90,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 21.9,
-      "cloudPercent": 99,
-      "precipitationMm": 0.03
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 22.1,
+      "cloudPercent": 77,
+      "precipitationMm": 0.1
     },
     {
       "name": "Middle East",
       "lat": 29,
       "lon": 48,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 11.4,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 9.3,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -171,22 +171,40 @@
       "name": "Southern Africa",
       "lat": -27,
       "lon": 25,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 28.6,
-      "cloudPercent": 29,
-      "precipitationMm": 0.03
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 22.3,
+      "cloudPercent": 13,
+      "precipitationMm": 0.25
     },
     {
       "name": "North Atlantic",
       "lat": 55,
       "lon": -36,
-      "observedAt": "2026-12-19T16:45Z",
-      "temperatureC": 4.9,
+      "observedAt": "2026-12-19T21:00Z",
+      "temperatureC": 6.9,
       "cloudPercent": 100,
-      "precipitationMm": 0.38
+      "precipitationMm": 0.13
     }
   ],
   "events": [
+    {
+      "id": "EONET_2736",
+      "title": "Iceberg B22A",
+      "category": "Sea and Lake Ice",
+      "lat": -69.36,
+      "lon": 161.99,
+      "date": "2026-12-18T00:00:00Z",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736"
+    },
+    {
+      "id": "EONET_6474",
+      "title": "Iceberg D35",
+      "category": "Sea and Lake Ice",
+      "lat": -60.25,
+      "lon": -42.75,
+      "date": "2026-12-18T00:00:00Z",
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6474"
+    },
     {
       "id": "EONET_27297",
       "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
@@ -384,27 +402,7 @@
       "lon": 169.447,
       "date": "2026-11-30T00:00:00Z",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27068"
-    },
-    {
-      "id": "EONET_26791",
-      "title": "Wildfire Dugger, Cleburne, Alabama",
-      "category": "Wildfires",
-      "lat": 33.877067,
-      "lon": -85.567703,
-      "date": "2026-11-25T10:43:00Z",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791"
-    },
-    {
-      "id": "EONET_27071",
-      "title": "Krakatau Volcano, Indonesia",
-      "category": "Volcanoes",
-      "lat": -6.1009,
-      "lon": 105.4233,
-      "date": "2026-11-25T00:00:00Z",
-      "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27071"
     }
   ],
-  "errors": [
-    "EONET: <urlopen error [Errno 101] Network is unreachable>"
-  ]
+  "errors": []
 }
