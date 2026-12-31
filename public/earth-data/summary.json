@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T21:17:25.795417+00:00",
+  "fetchedAt": "2026-12-31T06:08:02.455735+00:00",
   "weatherSource": "Open-Meteo Forecast API (model-based point samples)",
   "weatherUrl": "https://open-meteo.com/en/docs",
   "eventSource": "NASA EONET v3",
@@ -9,80 +9,80 @@
       "name": "North America",
       "lat": 40,
       "lon": -100,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 7.2,
-      "cloudPercent": 4,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": -3.6,
+      "cloudPercent": 98,
       "precipitationMm": 0.0
     },
     {
       "name": "South America",
       "lat": -15,
       "lon": -60,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 31.6,
-      "cloudPercent": 79,
-      "precipitationMm": 0.05
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 26.3,
+      "cloudPercent": 100,
+      "precipitationMm": 0.0
     },
     {
       "name": "Europe",
       "lat": 50,
       "lon": 12,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 1.4,
-      "cloudPercent": 99,
-      "precipitationMm": 0.0
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 2.5,
+      "cloudPercent": 100,
+      "precipitationMm": 0.1
     },
     {
       "name": "West Africa",
       "lat": 8,
       "lon": -3,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 28.1,
-      "cloudPercent": 96,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 22.5,
+      "cloudPercent": 0,
       "precipitationMm": 0.0
     },
     {
       "name": "East Africa",
       "lat": -5,
       "lon": 36,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 19.9,
-      "cloudPercent": 15,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 22.2,
+      "cloudPercent": 100,
       "precipitationMm": 0.0
     },
     {
       "name": "South Asia",
       "lat": 23,
       "lon": 80,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 15.2,
-      "cloudPercent": 82,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 22.2,
+      "cloudPercent": 0,
       "precipitationMm": 0.0
     },
     {
       "name": "East Asia",
       "lat": 35,
       "lon": 120,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 7.6,
-      "cloudPercent": 100,
-      "precipitationMm": 0.13
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 3.1,
+      "cloudPercent": 98,
+      "precipitationMm": 0.03
     },
     {
       "name": "Southeast Asia",
       "lat": 2,
       "lon": 114,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 20.5,
-      "cloudPercent": 100,
-      "precipitationMm": 0.05
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 25.0,
+      "cloudPercent": 79,
+      "precipitationMm": 0.0
     },
     {
       "name": "Australia",
       "lat": -25,
       "lon": 135,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 20.6,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 30.2,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -90,7 +90,7 @@
       "name": "Arctic",
       "lat": 75,
       "lon": 0,
-      "observedAt": "2026-12-30T21:15Z",
+      "observedAt": "2026-12-31T06:00Z",
       "temperatureC": -3.2,
       "cloudPercent": 100,
       "precipitationMm": 0.03
@@ -99,8 +99,8 @@
       "name": "Antarctic",
       "lat": -72,
       "lon": 35,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": -19.7,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": -17.0,
       "cloudPercent": 0,
       "precipitationMm": 0.0
     },
@@ -108,44 +108,44 @@
       "name": "North Pacific",
       "lat": 25,
       "lon": -155,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 21.6,
-      "cloudPercent": 5,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 21.1,
+      "cloudPercent": 4,
       "precipitationMm": 0.0
     },
     {
       "name": "South Pacific",
       "lat": -25,
       "lon": -135,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 22.2,
-      "cloudPercent": 36,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 22.4,
+      "cloudPercent": 100,
       "precipitationMm": 0.0
     },
     {
       "name": "Atlantic",
       "lat": 12,
       "lon": -35,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 26.0,
-      "cloudPercent": 11,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 25.7,
+      "cloudPercent": 19,
       "precipitationMm": 0.0
     },
     {
       "name": "Indian Ocean",
       "lat": -20,
       "lon": 80,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 25.1,
-      "cloudPercent": 94,
-      "precipitationMm": 0.83
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 25.9,
+      "cloudPercent": 84,
+      "precipitationMm": 0.05
     },
     {
       "name": "North Asia",
       "lat": 60,
       "lon": 90,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": -8.3,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": -5.2,
       "cloudPercent": 100,
       "precipitationMm": 0.0
     },
@@ -153,37 +153,37 @@
       "name": "Central America",
       "lat": 15,
       "lon": -90,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 19.8,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 15.0,
       "cloudPercent": 100,
-      "precipitationMm": 0.05
+      "precipitationMm": 0.0
     },
     {
       "name": "Middle East",
       "lat": 29,
       "lon": 48,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 14.1,
-      "cloudPercent": 81,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 15.8,
+      "cloudPercent": 100,
       "precipitationMm": 0.0
     },
     {
       "name": "Southern Africa",
       "lat": -27,
       "lon": 25,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 25.9,
-      "cloudPercent": 25,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 28.1,
+      "cloudPercent": 0,
       "precipitationMm": 0.0
     },
     {
       "name": "North Atlantic",
       "lat": 55,
       "lon": -36,
-      "observedAt": "2026-12-30T21:15Z",
-      "temperatureC": 3.0,
+      "observedAt": "2026-12-31T06:00Z",
+      "temperatureC": 6.7,
       "cloudPercent": 100,
-      "precipitationMm": 0.13
+      "precipitationMm": 0.0
     }
   ],
   "events": [
